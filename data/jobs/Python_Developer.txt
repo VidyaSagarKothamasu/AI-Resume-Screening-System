@@ -1,0 +1,5 @@
+Python
+OOP
+API
+MySQL
+Git
